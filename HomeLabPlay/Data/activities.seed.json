@@ -1,0 +1,2274 @@
+[
+  {
+    "id": "science-rubber-egg",
+    "title": "Eggshell Magic (Rubber Egg)",
+    "category": "science",
+    "sub_category": "chemical_reactions",
+    "age_min": 5,
+    "age_max": 8,
+    "duration_minutes": 15,
+    "prep_time_minutes": 5,
+    "mess_level": "medium",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "raw egg",
+        "quantity": "1",
+        "substitutes": []
+      },
+      {
+        "name": "white vinegar",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "clear jar",
+        "quantity": "1",
+        "substitutes": [
+          "clear glass"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision required.",
+      "Wash hands after handling raw egg.",
+      "Use a tray or sink area."
+    ],
+    "learning_goals": [
+      "Observe changes over time.",
+      "Understand that liquids can react with materials.",
+      "Practice asking prediction questions."
+    ],
+    "concept_tags": [
+      "reaction",
+      "observation",
+      "curiosity"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Place the egg gently in the jar.",
+        "visual": "step1_egg_in_jar"
+      },
+      {
+        "order": 2,
+        "text": "Pour vinegar until the egg is fully covered.",
+        "visual": "step2_add_vinegar"
+      },
+      {
+        "order": 3,
+        "text": "Wait 24 hours and watch for bubbles.",
+        "visual": null
+      },
+      {
+        "order": 4,
+        "text": "Rinse the egg and gently touch the shell surface.",
+        "visual": "step4_rinse"
+      }
+    ],
+    "step_visuals": [
+      "step1_egg_in_jar",
+      "step2_add_vinegar",
+      "step4_rinse"
+    ],
+    "parent_explainer": "Vinegar reacts with calcium compounds in the eggshell and releases gas bubbles while softening the shell.",
+    "variations": [
+      "Compare egg in water vs egg in vinegar.",
+      "Draw before/after observations."
+    ],
+    "success_signals": [
+      "Bubbles are visible around the shell.",
+      "Egg surface feels soft after soaking."
+    ],
+    "troubleshooting": [
+      "If the egg cracks, continue observing in the jar.",
+      "If no bubbles appear, make sure the egg is fully covered."
+    ],
+    "printable_summary": "Place egg in vinegar, observe bubble reaction, then compare shell texture after 24 hours.",
+    "language_level": "parent_facing",
+    "featured_image": "rubber_egg_hero",
+    "seasonal_tags": [],
+    "group_size": "1-2",
+    "special_needs_adaptations": [
+      "Offer visual first/next cards for each step."
+    ],
+    "cleanup_tips": [
+      "Dispose liquid in sink and sanitize surface."
+    ],
+    "estimated_cost": 2.0,
+    "repeatability_score": 4
+  },
+  {
+    "id": "math-sock-toss-counting",
+    "title": "Sock Toss Counting Game",
+    "category": "math",
+    "sub_category": "counting",
+    "age_min": 4,
+    "age_max": 7,
+    "duration_minutes": 8,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "rolled socks",
+        "quantity": "6",
+        "substitutes": [
+          "soft balls"
+        ]
+      },
+      {
+        "name": "bucket",
+        "quantity": "1",
+        "substitutes": [
+          "laundry basket"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Use a clear play area to avoid slips."
+    ],
+    "learning_goals": [
+      "Count objects accurately.",
+      "Practice turn-taking."
+    ],
+    "concept_tags": [
+      "counting",
+      "turn_taking",
+      "number_sense"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Place the bucket 3-5 steps away.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Each toss into the bucket earns one point.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Count points after each round and compare totals.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Short movement rounds keep engagement high while repeated counting builds number confidence.",
+    "variations": [
+      "Move the bucket farther for a challenge.",
+      "Call out a target number to reach."
+    ],
+    "success_signals": [
+      "Child counts points without skipping.",
+      "Child asks to play another round."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to two quick rounds."
+    ],
+    "printable_summary": "Toss socks into a bucket, count each hit, compare round scores.",
+    "language_level": "parent_facing",
+    "featured_image": "sock_toss_hero"
+  },
+  {
+    "id": "creativity-color-collage",
+    "title": "Color Scavenger Collage",
+    "category": "creativity",
+    "sub_category": "art_and_observation",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 20,
+    "prep_time_minutes": 5,
+    "mess_level": "low",
+    "energy_level": "mixed",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "paper",
+        "quantity": "2 sheets",
+        "substitutes": [
+          "cardstock"
+        ]
+      },
+      {
+        "name": "glue stick",
+        "quantity": "1",
+        "substitutes": [
+          "tape"
+        ]
+      },
+      {
+        "name": "old magazines or color scraps",
+        "quantity": "as needed",
+        "substitutes": [
+          "drawn color patches"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Use child-safe scissors if cutting."
+    ],
+    "learning_goals": [
+      "Classify objects by color.",
+      "Describe observations with words."
+    ],
+    "concept_tags": [
+      "classification",
+      "vocabulary",
+      "creativity"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Pick one color and find matching items or cutouts.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Glue all finds onto one collage sheet.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a second color and compare sheets.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Sorting by visual properties supports early science observation and language development.",
+    "variations": [
+      "Sort by texture after color.",
+      "Create a rainbow collage with 3-4 colors."
+    ],
+    "success_signals": [
+      "Child groups items by color correctly.",
+      "Child uses descriptive words while sorting."
+    ],
+    "troubleshooting": [
+      "If supplies are limited, draw objects instead of cutting."
+    ],
+    "printable_summary": "Find color-matching objects, group them, and build a simple collage.",
+    "language_level": "parent_facing",
+    "featured_image": "color_collage_hero"
+  },
+  {
+    "id": "life-skills-set-table",
+    "title": "Set the Table Match Game",
+    "category": "life_skills",
+    "sub_category": "daily_routines",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 10,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "plates",
+        "quantity": "2-4",
+        "substitutes": []
+      },
+      {
+        "name": "cups",
+        "quantity": "2-4",
+        "substitutes": []
+      },
+      {
+        "name": "spoons/forks",
+        "quantity": "2-4 each",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Use child-safe utensils for younger children."
+    ],
+    "learning_goals": [
+      "Match one place setting per person.",
+      "Practice sequencing daily routines."
+    ],
+    "concept_tags": [
+      "matching",
+      "responsibility",
+      "independence"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Count how many people are eating.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Place one plate and one cup at each seat.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Add utensils and check each setting together.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Routine tasks build executive function and one-to-one correspondence in a practical context.",
+    "variations": [
+      "Add napkin folding challenge.",
+      "Set for pretend guests and recount."
+    ],
+    "success_signals": [
+      "Child places one set per person.",
+      "Child needs fewer prompts over time."
+    ],
+    "troubleshooting": [
+      "If mismatched counts occur, recount together before resetting."
+    ],
+    "printable_summary": "Count diners, place matching table items, and review each setting.",
+    "language_level": "parent_facing",
+    "featured_image": "set_table_hero"
+  },
+  {
+    "id": "behavior-calm-breathing",
+    "title": "Stuffed Animal Belly Breathing",
+    "category": "behavior_social",
+    "sub_category": "self_regulation",
+    "age_min": 3,
+    "age_max": 10,
+    "duration_minutes": 6,
+    "prep_time_minutes": 1,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small stuffed animal",
+        "quantity": "1",
+        "substitutes": [
+          "light beanbag"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Keep breathing gentle and comfortable."
+    ],
+    "learning_goals": [
+      "Notice body signals and calm breathing rhythm.",
+      "Build emotional regulation habits."
+    ],
+    "concept_tags": [
+      "self_regulation",
+      "mindfulness",
+      "emotions"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Lie down and place stuffed animal on the belly.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Inhale slowly and watch the toy rise.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Exhale slowly and watch the toy lower.",
+        "visual": null
+      },
+      {
+        "order": 4,
+        "text": "Repeat for five rounds.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "A visible breathing cue gives children a concrete way to practice slowing down when stressed.",
+    "variations": [
+      "Count to three on inhale and exhale.",
+      "Use a calm timer song."
+    ],
+    "success_signals": [
+      "Breathing pace slows over rounds.",
+      "Child reports feeling calmer."
+    ],
+    "troubleshooting": [
+      "If lying down is hard, do seated breathing with hands on belly."
+    ],
+    "printable_summary": "Use a stuffed animal as a visual breathing guide for five calm rounds.",
+    "language_level": "parent_facing",
+    "featured_image": "belly_breathing_hero"
+  },
+  {
+    "id": "movement-shape-hop",
+    "title": "Shape Hop Challenge",
+    "category": "movement",
+    "sub_category": "active_learning",
+    "age_min": 4,
+    "age_max": 9,
+    "duration_minutes": 10,
+    "prep_time_minutes": 5,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "masking tape",
+        "quantity": "1 roll",
+        "substitutes": [
+          "chalk outdoors"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Create space away from furniture corners."
+    ],
+    "learning_goals": [
+      "Identify shapes quickly.",
+      "Build balance and coordination."
+    ],
+    "concept_tags": [
+      "shapes",
+      "gross_motor",
+      "focus"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Make three taped shapes on the floor.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Call a shape and have your child hop to it.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Increase speed or call two-shape sequences.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Movement tied to learning prompts helps retention while supporting physical regulation.",
+    "variations": [
+      "Add color cues with shape names.",
+      "Turn it into a two-player relay."
+    ],
+    "success_signals": [
+      "Child recognizes shapes with fewer hints.",
+      "Child sustains focus through multiple rounds."
+    ],
+    "troubleshooting": [
+      "If pace is too fast, pause between calls."
+    ],
+    "printable_summary": "Tape shapes, call prompts, and hop to reinforce shape recognition with movement.",
+    "language_level": "parent_facing",
+    "featured_image": "shape_hop_hero"
+  },
+  {
+    "id": "science-sink-float",
+    "title": "Sink or Float Kitchen Test",
+    "category": "science",
+    "sub_category": "observation",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 12,
+    "prep_time_minutes": 5,
+    "mess_level": "medium",
+    "energy_level": "mixed",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "observation",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-sink-float_hero"
+  },
+  {
+    "id": "science-color-mixing-cups",
+    "title": "Color Mixing Water Cups",
+    "category": "science",
+    "sub_category": "color_science",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 10,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "color_science",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-color-mixing-cups_hero"
+  },
+  {
+    "id": "science-walking-water",
+    "title": "Walking Water Color Transfer",
+    "category": "science",
+    "sub_category": "capillary_action",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 15,
+    "prep_time_minutes": 5,
+    "mess_level": "medium",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "capillary_action",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-walking-water_hero"
+  },
+  {
+    "id": "science-pepper-soap-germs",
+    "title": "Pepper and Soap Magic Germs",
+    "category": "science",
+    "sub_category": "surface_tension",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 8,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "mixed",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "surface_tension",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-pepper-soap-germs_hero"
+  },
+  {
+    "id": "science-shadow-tracking",
+    "title": "Shadow Tracking Challenge",
+    "category": "science",
+    "sub_category": "sun_and_light",
+    "age_min": 6,
+    "age_max": 10,
+    "duration_minutes": 20,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "outdoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "sun_and_light",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-shadow-tracking_hero"
+  },
+  {
+    "id": "science-ice-melting-race",
+    "title": "Ice Melting Race",
+    "category": "science",
+    "sub_category": "temperature",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 15,
+    "prep_time_minutes": 4,
+    "mess_level": "medium",
+    "energy_level": "mixed",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "temperature",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-ice-melting-race_hero"
+  },
+  {
+    "id": "science-dissolve-test",
+    "title": "Dissolve Test Lab",
+    "category": "science",
+    "sub_category": "materials_testing",
+    "age_min": 6,
+    "age_max": 10,
+    "duration_minutes": 18,
+    "prep_time_minutes": 6,
+    "mess_level": "medium",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "materials_testing",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-dissolve-test_hero"
+  },
+  {
+    "id": "science-balloon-rocket-string",
+    "title": "Balloon Rocket on String",
+    "category": "science",
+    "sub_category": "forces_motion",
+    "age_min": 6,
+    "age_max": 11,
+    "duration_minutes": 12,
+    "prep_time_minutes": 6,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "clear cup",
+        "quantity": "2",
+        "substitutes": [
+          "jar"
+        ]
+      },
+      {
+        "name": "water",
+        "quantity": "1 cup",
+        "substitutes": []
+      },
+      {
+        "name": "household item",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "forces_motion",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "science-balloon-rocket-string_hero"
+  },
+  {
+    "id": "math-coin-sorting-count",
+    "title": "Coin Sorting and Counting",
+    "category": "math",
+    "sub_category": "counting",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 12,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "counting",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-coin-sorting-count_hero"
+  },
+  {
+    "id": "math-dice-add-move",
+    "title": "Dice Add and Move",
+    "category": "math",
+    "sub_category": "addition",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 10,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "addition",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-dice-add-move_hero"
+  },
+  {
+    "id": "math-number-hunt-home",
+    "title": "Number Hunt at Home",
+    "category": "math",
+    "sub_category": "number_recognition",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 12,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "number_recognition",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-number-hunt-home_hero"
+  },
+  {
+    "id": "math-shape-treasure-hunt",
+    "title": "Shape Treasure Hunt",
+    "category": "math",
+    "sub_category": "shapes",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 10,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "shapes",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-shape-treasure-hunt_hero"
+  },
+  {
+    "id": "math-measure-nonstandard",
+    "title": "Measure with Blocks and Spoons",
+    "category": "math",
+    "sub_category": "measurement",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 14,
+    "prep_time_minutes": 5,
+    "mess_level": "low",
+    "energy_level": "mixed",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "measurement",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-measure-nonstandard_hero"
+  },
+  {
+    "id": "math-pattern-bracelet",
+    "title": "Pattern Bracelet Challenge",
+    "category": "math",
+    "sub_category": "patterns",
+    "age_min": 6,
+    "age_max": 10,
+    "duration_minutes": 20,
+    "prep_time_minutes": 7,
+    "mess_level": "medium",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "small counters",
+        "quantity": "10-20",
+        "substitutes": [
+          "beans",
+          "buttons"
+        ]
+      },
+      {
+        "name": "paper",
+        "quantity": "1 sheet",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "patterns",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "math-pattern-bracelet_hero"
+  },
+  {
+    "id": "creativity-story-stones",
+    "title": "Story Stones Prompt Game",
+    "category": "creativity",
+    "sub_category": "storytelling",
+    "age_min": 5,
+    "age_max": 10,
+    "duration_minutes": 15,
+    "prep_time_minutes": 5,
+    "mess_level": "low",
+    "energy_level": "mixed",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "paper",
+        "quantity": "2 sheets",
+        "substitutes": [
+          "cardstock"
+        ]
+      },
+      {
+        "name": "markers",
+        "quantity": "1 set",
+        "substitutes": [
+          "crayons"
+        ]
+      },
+      {
+        "name": "glue",
+        "quantity": "1",
+        "substitutes": [
+          "tape"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "storytelling",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "creativity-story-stones_hero"
+  },
+  {
+    "id": "creativity-texture-rubbings",
+    "title": "Texture Rubbings Art",
+    "category": "creativity",
+    "sub_category": "observation_art",
+    "age_min": 4,
+    "age_max": 9,
+    "duration_minutes": 15,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "paper",
+        "quantity": "2 sheets",
+        "substitutes": [
+          "cardstock"
+        ]
+      },
+      {
+        "name": "markers",
+        "quantity": "1 set",
+        "substitutes": [
+          "crayons"
+        ]
+      },
+      {
+        "name": "glue",
+        "quantity": "1",
+        "substitutes": [
+          "tape"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "observation_art",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "creativity-texture-rubbings_hero"
+  },
+  {
+    "id": "creativity-shape-robot-collage",
+    "title": "Shape Robot Collage",
+    "category": "creativity",
+    "sub_category": "shape_art",
+    "age_min": 5,
+    "age_max": 9,
+    "duration_minutes": 18,
+    "prep_time_minutes": 6,
+    "mess_level": "medium",
+    "energy_level": "mixed",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "paper",
+        "quantity": "2 sheets",
+        "substitutes": [
+          "cardstock"
+        ]
+      },
+      {
+        "name": "markers",
+        "quantity": "1 set",
+        "substitutes": [
+          "crayons"
+        ]
+      },
+      {
+        "name": "glue",
+        "quantity": "1",
+        "substitutes": [
+          "tape"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "shape_art",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "creativity-shape-robot-collage_hero"
+  },
+  {
+    "id": "creativity-family-map",
+    "title": "Draw a Family Map",
+    "category": "creativity",
+    "sub_category": "spatial_language",
+    "age_min": 6,
+    "age_max": 11,
+    "duration_minutes": 20,
+    "prep_time_minutes": 5,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "paper",
+        "quantity": "2 sheets",
+        "substitutes": [
+          "cardstock"
+        ]
+      },
+      {
+        "name": "markers",
+        "quantity": "1 set",
+        "substitutes": [
+          "crayons"
+        ]
+      },
+      {
+        "name": "glue",
+        "quantity": "1",
+        "substitutes": [
+          "tape"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "spatial_language",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "creativity-family-map_hero"
+  },
+  {
+    "id": "life-skills-fold-towels",
+    "title": "Folding Towels Challenge",
+    "category": "life_skills",
+    "sub_category": "home_routines",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 10,
+    "prep_time_minutes": 2,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "everyday home items",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "home_routines",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "life-skills-fold-towels_hero"
+  },
+  {
+    "id": "life-skills-watering-plants",
+    "title": "Watering Plants Routine",
+    "category": "life_skills",
+    "sub_category": "responsibility",
+    "age_min": 4,
+    "age_max": 8,
+    "duration_minutes": 8,
+    "prep_time_minutes": 2,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "everyday home items",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "responsibility",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "life-skills-watering-plants_hero"
+  },
+  {
+    "id": "life-skills-room-reset-checklist",
+    "title": "Room Reset Checklist Game",
+    "category": "life_skills",
+    "sub_category": "checklists",
+    "age_min": 5,
+    "age_max": 10,
+    "duration_minutes": 12,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "everyday home items",
+        "quantity": "as needed",
+        "substitutes": []
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "checklists",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "life-skills-room-reset-checklist_hero"
+  },
+  {
+    "id": "behavior-feelings-checkin",
+    "title": "Feelings Check-In Cards",
+    "category": "behavior_social",
+    "sub_category": "emotions",
+    "age_min": 4,
+    "age_max": 10,
+    "duration_minutes": 8,
+    "prep_time_minutes": 2,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "paper cards",
+        "quantity": "4-6",
+        "substitutes": [
+          "sticky notes"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "emotions",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "behavior-feelings-checkin_hero"
+  },
+  {
+    "id": "behavior-gratitude-jar",
+    "title": "Gratitude Jar Reflection",
+    "category": "behavior_social",
+    "sub_category": "mindfulness",
+    "age_min": 5,
+    "age_max": 11,
+    "duration_minutes": 10,
+    "prep_time_minutes": 3,
+    "mess_level": "low",
+    "energy_level": "calm",
+    "indoor_outdoor": "indoor",
+    "materials": [
+      {
+        "name": "paper cards",
+        "quantity": "4-6",
+        "substitutes": [
+          "sticky notes"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "mindfulness",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "behavior-gratitude-jar_hero"
+  },
+  {
+    "id": "movement-animal-walk-course",
+    "title": "Animal Walk Obstacle Course",
+    "category": "movement",
+    "sub_category": "gross_motor",
+    "age_min": 4,
+    "age_max": 9,
+    "duration_minutes": 12,
+    "prep_time_minutes": 4,
+    "mess_level": "low",
+    "energy_level": "active",
+    "indoor_outdoor": "both",
+    "materials": [
+      {
+        "name": "open floor space",
+        "quantity": "1 area",
+        "substitutes": []
+      },
+      {
+        "name": "tape markers",
+        "quantity": "4",
+        "substitutes": [
+          "chalk"
+        ]
+      }
+    ],
+    "safety_notes": [
+      "Adult supervision recommended.",
+      "Use a clear, safe play area."
+    ],
+    "learning_goals": [
+      "Practice hands-on learning through play.",
+      "Build confidence through short activity rounds."
+    ],
+    "concept_tags": [
+      "gross_motor",
+      "play_based_learning"
+    ],
+    "steps": [
+      {
+        "order": 1,
+        "text": "Set up materials in an easy-to-reach area.",
+        "visual": null
+      },
+      {
+        "order": 2,
+        "text": "Guide your child through one round and narrate what to notice.",
+        "visual": null
+      },
+      {
+        "order": 3,
+        "text": "Repeat with a small variation and compare outcomes.",
+        "visual": null
+      }
+    ],
+    "step_visuals": null,
+    "parent_explainer": "Use short prompts and observations to keep the activity focused and child-led.",
+    "variations": [
+      "Make it easier with fewer materials.",
+      "Make it harder by adding a timed challenge."
+    ],
+    "success_signals": [
+      "Child stays engaged through all steps.",
+      "Child can explain one thing they noticed."
+    ],
+    "troubleshooting": [
+      "If interest drops, shorten to one quick round.",
+      "If setup feels complex, remove one material."
+    ],
+    "printable_summary": "Quick home activity with simple setup, three guided steps, and one reflection prompt.",
+    "language_level": "parent_facing",
+    "featured_image": "movement-animal-walk-course_hero"
+  }
+]
