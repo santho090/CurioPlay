@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HomeLabPlay Activity",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "category",
+    "sub_category",
+    "age_min",
+    "age_max",
+    "duration_minutes",
+    "prep_time_minutes",
+    "mess_level",
+    "energy_level",
+    "indoor_outdoor",
+    "materials",
+    "safety_notes",
+    "learning_goals",
+    "concept_tags",
+    "steps",
+    "variations",
+    "success_signals",
+    "troubleshooting",
+    "printable_summary",
+    "language_level",
+    "featured_image"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "science",
+        "math",
+        "games",
+        "creativity",
+        "life_skills",
+        "behavior_social",
+        "movement"
+      ]
+    },
+    "sub_category": {
+      "type": "string"
+    },
+    "age_min": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 13
+    },
+    "age_max": {
+      "type": "integer",
+      "minimum": 2,
+      "maximum": 13
+    },
+    "duration_minutes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "prep_time_minutes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "mess_level": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    },
+    "energy_level": {
+      "type": "string",
+      "enum": ["calm", "active", "mixed"]
+    },
+    "indoor_outdoor": {
+      "type": "string",
+      "enum": ["indoor", "outdoor", "both"]
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/material"
+      }
+    },
+    "safety_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "learning_goals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "concept_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "step_visuals": {
+      "type": ["array", "null"],
+      "items": {
+        "type": "string"
+      }
+    },
+    "parent_explainer": {
+      "type": ["string", "null"]
+    },
+    "variations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "success_signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "troubleshooting": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "printable_summary": {
+      "type": "string"
+    },
+    "language_level": {
+      "type": "string",
+      "enum": ["parent_facing", "kid_facing"]
+    },
+    "featured_image": {
+      "type": "string"
+    },
+    "seasonal_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "group_size": {
+      "type": "string"
+    },
+    "special_needs_adaptations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "cleanup_tips": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "estimated_cost": {
+      "type": "number",
+      "minimum": 0
+    },
+    "repeatability_score": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    }
+  },
+  "$defs": {
+    "material": {
+      "type": "object",
+      "required": ["name", "substitutes"],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "quantity": {
+          "type": ["string", "null"]
+        },
+        "substitutes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": ["order", "text"],
+      "properties": {
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "text": {
+          "type": "string"
+        },
+        "visual": {
+          "type": ["string", "null"]
+        }
+      }
+    }
+  }
+}
